@@ -1,7 +1,7 @@
 <!-- header -->
 ```
 ╔══════════════════════════════════════════════════════════════╗
-║  sudarshan mallibhat · bengaluru, india · @sudarshanmg      ║
+║  sudarshan mallibhat · bengaluru, india · @sudarshanmg       ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
 
@@ -24,14 +24,14 @@ My repos range from low-level algorithms (Huffman compression, neural nets from 
 
 | Project | Description | Stack |
 |---------|-------------|-------|
+| [**Kube Credentials**](https://github.com/sudarshanmg/kube-credentials) | A production-grade, cloud-native credential issuance and verification system built with microservices architecture, deployed on AWS with full CI/CD automation. |
 | [**gotask**](https://github.com/sudarshanmg/gotask) | Production-ready Go REST API — JWT auth, clean architecture (handler → service → repo), pagination, filtering, sorting. Dockerized. | Go, PostgreSQL, Docker |
 | [**huffman**](https://github.com/sudarshanmg/huffman) | Lossless file compressor in C++ using Huffman coding. Min-heap + tree internally. Works on any file type. | C++, DSA |
 | [**ANN from scratch**](https://github.com/sudarshanmg/ANN) | Full artificial neural network library in pure Python + NumPy. No frameworks. Backprop, activations, layers — all hand-rolled. | Python, NumPy |
 | [**frogify**](https://github.com/sudarshanmg/frogify) | Upload, share and stream music. Full-stack Next.js app with Supabase storage, NextAuth, PostgreSQL. | Next.js, TypeScript, Supabase |
 | [**FIS — Faculty System**](https://github.com/sudarshanmg/faculty-system) | Custom CRUD app for college to manage faculty info with role-based access. | Next.js, TypeScript, Supabase, PostgreSQL |
 | [**Discord Clone**](https://github.com/sudarshanmg) | [WIP] Full Discord clone with real-time video/audio — WebRTC, socket.io. | Next.js, TypeScript, WebRTC, socket.io |
-| [**pragyatha**](https://github.com/sudarshanmg/pragyatha) | College fest website. Actually deployed and used. | Next.js, TypeScript, Appwrite |
-| [**currency-converter**](https://github.com/sudarshanmg/currency-converter) | Cross-platform desktop app — Electron.js + React, live exchange rates. | React, Electron, Node.js |
+
 
 ---
 
