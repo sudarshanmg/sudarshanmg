@@ -14,7 +14,6 @@ Fiddling with every new tech since 2020. Currently making creaking noises at **T
 
 ## 👤 About
 
-BE in Information Science from **Malnad College of Engineering** (CGPA: 8.11).
 I enjoy writing logic, solving problems, and picking up new tech before I've finished the last one.
 My repos range from low-level algorithms (Huffman compression, neural nets from scratch) to production web apps (music platforms, faculty systems, Discord clones) to Go REST APIs with clean architecture. **Embedded systems by day, everything else by night.**
 
