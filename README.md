@@ -1,90 +1,72 @@
-<!-- header -->
-```
-╔══════════════════════════════════════════════════════════════╗
-║  sudarshan mallibhat · bengaluru, india · @sudarshanmg       ║
-╚══════════════════════════════════════════════════════════════╝
-```
+<p align="center">
+  <img src="assets/header.svg" alt="Hi, I'm Sudarshan MG. Software engineer: Qt/QML, systems and the web. Bengaluru." width="100%">
+</p>
 
-# Hi, I'm Sudarshan MG 👋
+<p align="center">
+  <a href="https://sudarshanmg.vercel.app"><img src="https://img.shields.io/badge/portfolio-sudarshanmg.vercel.app-ededea?style=flat-square&labelColor=0b0b0e" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/sudarshan-mallibhat-ab8b39209"><img src="https://img.shields.io/badge/LinkedIn-connect-7ea2ff?style=flat-square&labelColor=0b0b0e&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.buymeacoffee.com/sudarshanmg"><img src="https://img.shields.io/badge/buy_me_a_coffee-support-5F7FFF?style=flat-square&labelColor=0b0b0e&logo=buymeacoffee&logoColor=white" alt="Buy me a coffee"></a>
+</p>
 
-Software engineer & designer — from **Huffman trees in C++** to **Go backends** to **Next.js music platforms**.
-Fiddling with every new tech since 2020. Currently making creaking noises at **Toshiba Software India**.
-
----
-
-## 👤 About
-
-I enjoy writing logic, solving problems, and picking up new tech before I've finished the last one.
-My repos range from low-level algorithms (Huffman compression, neural nets from scratch) to production web apps (music platforms, faculty systems, Discord clones) to Go REST APIs with clean architecture. **Embedded systems by day, everything else by night.**
+I build things that have to feel right: embedded Qt/QML interfaces at **Toshiba Software India** by day, and by night, desktops, products and tools that I'd want to use myself. I like the whole stack, from shaders and C++ up to the product page.
 
 ---
 
-## 🚀 Projects
+## Featured
 
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [**Kube Credentials**](https://github.com/sudarshanmg/kube-credentials) | A production-grade, cloud-native credential issuance and verification system built with microservices architecture, deployed on AWS with full CI/CD automation. |
-| [**gotask**](https://github.com/sudarshanmg/gotask) | Production-ready Go REST API — JWT auth, clean architecture (handler → service → repo), pagination, filtering, sorting. Dockerized. | Go, PostgreSQL, Docker |
-| [**huffman**](https://github.com/sudarshanmg/huffman) | Lossless file compressor in C++ using Huffman coding. Min-heap + tree internally. Works on any file type. | C++, DSA |
-| [**ANN from scratch**](https://github.com/sudarshanmg/ANN) | Full artificial neural network library in pure Python + NumPy. No frameworks. Backprop, activations, layers — all hand-rolled. | Python, NumPy |
-| [**frogify**](https://github.com/sudarshanmg/frogify) | Upload, share and stream music. Full-stack Next.js app with Supabase storage, NextAuth, PostgreSQL. | Next.js, TypeScript, Supabase |
-| [**FIS — Faculty System**](https://github.com/sudarshanmg/faculty-system) | Custom CRUD app for college to manage faculty info with role-based access. | Next.js, TypeScript, Supabase, PostgreSQL |
-| [**Discord Clone**](https://github.com/sudarshanmg) | [WIP] Full Discord clone with real-time video/audio — WebRTC, socket.io. | Next.js, TypeScript, WebRTC, socket.io |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sudarshanmg/liquid-glass"><img src="assets/liquid-glass.jpg" alt="liquid-glass desktop"></a>
+      <h3><a href="https://github.com/sudarshanmg/liquid-glass">liquid-glass</a></h3>
+      A Hyprland desktop built around one light that follows your pointer, with <b>true liquid glass</b>: real refraction and colour dispersion on every glass edge, a dock that becomes the launcher, and a lock screen that signs itself. About 2% GPU.
+      <br><br><code>QML</code> <code>GLSL</code> <code>Slang</code> <code>Hyprland</code> <code>Python</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://focuskitty.app"><img src="assets/focuskitty.jpg" alt="FocusKitty"></a>
+      <h3><a href="https://focuskitty.app">FocusKitty</a></h3>
+      An aesthetic Pomodoro timer with a cat who cheers you on: ambient sounds, a task planner, focus stats and streaks, and Plus subscriptions. Live on the web, with an Expo mobile app in testing.
+      <br><br><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>Stripe</code> <code>Expo</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sudarshanmg/flex-ai"><img src="assets/flex-ai.jpg" alt="flex-ai"></a>
+      <h3><a href="https://github.com/sudarshanmg/flex-ai">flex-ai</a></h3>
+      An AI recruiter you talk to in plain English. It turns a hiring brief into filters and a scoring rubric, ranks candidates with Gemini, and refines both from your feedback until you freeze a shortlist. Survives rate limits by rotating models.
+      <br><br><code>Next.js</code> <code>TypeScript</code> <code>Gemini</code> <code>zod</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>At work</h3>
+      <b>app-core</b>: a shared Qt/QML framework behind 7+ embedded display applications across Toshiba TEC printer models, built from one model-driven codebase.<br><br>
+      <b>PDF translation platform</b>: an internal document-translation app adopted org-wide, covering 7+ languages with role-based access.<br><br>
+      <b>Offline PDF editor</b> (building): tiled OpenGL rendering, per-thread render contexts and non-destructive annotations.
+      <br><br><code>C++</code> <code>Qt6</code> <code>QML</code> <code>OpenGL</code> <code>Flask</code>
+    </td>
+  </tr>
+</table>
 
+### Also built
 
----
-
-## 🛠️ Stack
-
-**Languages**
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-
-**Frameworks & Tools**
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
-![Qt/QML](https://img.shields.io/badge/Qt%20%2F%20QML-41CD52?style=flat-square&logo=qt&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-
----
-
-## ⚡ Fun Facts
-
-- Writes **C++** and **Next.js** in the same week — no crises
-- Built a neural network with **zero ML frameworks**
-- My code runs on **barcode printers**, not just servers
-- `scp` is my CI/CD pipeline and I stand by that
-- College fest site? Shipped it. **Actually deployed.**
+| Project | What it is |
+|---|---|
+| [**oneliner**](https://oneliner-steel.vercel.app) | Real-time collaborative fiction: one sentence per hour, stories that branch forever. Next.js, Supabase, Groq. |
+| [**kube-credentials**](https://github.com/sudarshanmg/kube-credentials) | Cloud-native credential issuing and verification as microservices on AWS, with CI/CD. |
+| [**gotask**](https://github.com/sudarshanmg/gotask) | A task-manager REST API in Go: JWT auth, clean architecture, filtering, sorting, pagination. |
+| [**huffman**](https://github.com/sudarshanmg/huffman) | A lossless file compressor in C++ using Huffman coding and bit-level I/O. |
+| [**ANN**](https://github.com/sudarshanmg/ANN) | A neural network with backpropagation in pure Python and NumPy, no frameworks. |
+| [**frogify**](https://frogify.vercel.app) | Upload, share and stream music. Next.js, Supabase, NextAuth. |
 
 ---
 
-## 📊 By the Numbers
+## Tools I reach for
 
-| | |
-|--|--|
-| **25** | public repos across Go, C++, Python, TypeScript, React |
-| **5+** | languages actively used across projects |
-| **8.11** | CGPA — Malnad College of Engineering, IS dept |
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,qt,go,ts,python,react,nextjs,tailwind,postgres,supabase,docker,linux,arch&theme=dark&perline=13" alt="C++, Qt, Go, TypeScript, Python, React, Next.js, Tailwind, PostgreSQL, Supabase, Docker, Linux, Arch">
+</p>
 
 ---
 
-> 🌐 [sudarshanmg.vercel.app](https://sudarshanmg.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/sudarshan-mallibhat-ab8b39209)
-
-```
-$ git push origin main --force        // made with ♥ in BLR
-```
+<p align="center">
+  <sub>Writes C++ and Next.js in the same week. Built a neural net with zero ML frameworks. Has code running on barcode printers.</sub>
+</p>
