@@ -50,6 +50,7 @@ I build things that have to feel right: embedded Qt/QML interfaces at **Toshiba 
 
 | Project | What it is |
 |---|---|
+| [**gpuwho**](https://github.com/sudarshanmg/gpuwho) | Which processes are using your GPU? A `top` for the GPU on Linux, per process and per engine. Go, single static binary. |
 | [**oneliner**](https://oneliner-steel.vercel.app) | Real-time collaborative fiction: one sentence per hour, stories that branch forever. Next.js, Supabase, Groq. |
 | [**kube-credentials**](https://github.com/sudarshanmg/kube-credentials) | Cloud-native credential issuing and verification as microservices on AWS, with CI/CD. |
 | [**gotask**](https://github.com/sudarshanmg/gotask) | A task-manager REST API in Go: JWT auth, clean architecture, filtering, sorting, pagination. |
