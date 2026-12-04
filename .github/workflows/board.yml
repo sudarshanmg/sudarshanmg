@@ -1,0 +1,26 @@
+name: profile board
+on:
+  schedule:
+    - cron: "0 6 * * *"   # daily, 06:00 UTC
+  workflow_dispatch:
+  push:
+    paths: ["scripts/board.py", "assets/*.jpg"]
+permissions:
+  contents: write
+jobs:
+  board:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the tiles and README
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/board.py
+      - name: Commit if anything changed
+        run: |
+          git add -A assets/tiles README.md
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh profile board"
+          git push
