@@ -10,6 +10,12 @@
 
 I build things that have to feel right: embedded Qt/QML interfaces at **Toshiba Software India** by day, and by night, desktops, products and tools that I'd want to use myself. I like the whole stack, from shaders and C++ up to the product page.
 
+
+<p align="center">
+  <a href="https://sudarshanmg.vercel.app"><img src="assets/wrapped.svg" alt="My 2026 on GitHub: stars, repos, what I shipped, languages" width="420"></a>
+</p>
+<p align="center"><sub>Updated daily from my public repos.</sub></p>
+
 ---
 
 ## Featured
@@ -19,7 +25,7 @@ I build things that have to feel right: embedded Qt/QML interfaces at **Toshiba 
     <td width="50%" valign="top">
       <a href="https://github.com/sudarshanmg/liquid-glass"><img src="assets/liquid-glass.jpg" alt="liquid-glass desktop"></a>
       <h3><a href="https://github.com/sudarshanmg/liquid-glass">liquid-glass</a></h3>
-      A Hyprland desktop built around one light that follows your pointer, with <b>true liquid glass</b>: real refraction and colour dispersion on every glass edge, a dock that becomes the launcher, and a lock screen that signs itself. About 2% GPU.
+      <b>★ 41.</b> A Hyprland desktop built around one light that follows your pointer, with <b>true liquid glass</b>: real refraction and colour dispersion on every glass edge, a dock that becomes the launcher, and a lock screen that signs itself. About 2% GPU.
       <br><br><code>QML</code> <code>GLSL</code> <code>Slang</code> <code>Hyprland</code> <code>Python</code>
     </td>
     <td width="50%" valign="top">
